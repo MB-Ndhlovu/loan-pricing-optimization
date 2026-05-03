@@ -1,0 +1,76 @@
+{
+  "loan_amount": {
+    "best_model": "Gradient Boosting",
+    "metrics": {
+      "Linear Regression": {
+        "rmse": 1471.7249,
+        "mae": 1165.3222,
+        "r2": 0.9188,
+        "mape": 3.78,
+        "cv_r2_mean": 0.9093,
+        "cv_r2_std": 0.0062
+      },
+      "Ridge Regression": {
+        "rmse": 1471.0478,
+        "mae": 1164.8303,
+        "r2": 0.9189,
+        "mape": 3.78,
+        "cv_r2_mean": 0.9093,
+        "cv_r2_std": 0.0061
+      },
+      "Random Forest": {
+        "rmse": 1224.8978,
+        "mae": 936.0309,
+        "r2": 0.9437,
+        "mape": 3.17,
+        "cv_r2_mean": 0.9337,
+        "cv_r2_std": 0.005
+      },
+      "Gradient Boosting": {
+        "rmse": 816.288,
+        "mae": 627.7148,
+        "r2": 0.975,
+        "mape": 2.1,
+        "cv_r2_mean": 0.9686,
+        "cv_r2_std": 0.0028
+      }
+    }
+  },
+  "interest_rate": {
+    "best_model": "Ridge Regression",
+    "metrics": {
+      "Linear Regression": {
+        "rmse": 1.1905,
+        "mae": 0.9503,
+        "r2": 0.7783,
+        "mape": 5.12,
+        "cv_r2_mean": 0.7829,
+        "cv_r2_std": 0.0152
+      },
+      "Ridge Regression": {
+        "rmse": 1.1903,
+        "mae": 0.9502,
+        "r2": 0.7784,
+        "mape": 5.12,
+        "cv_r2_mean": 0.7831,
+        "cv_r2_std": 0.015
+      },
+      "Random Forest": {
+        "rmse": 1.2466,
+        "mae": 0.9907,
+        "r2": 0.757,
+        "mape": 5.33,
+        "cv_r2_mean": 0.7622,
+        "cv_r2_std": 0.0152
+      },
+      "Gradient Boosting": {
+        "rmse": 1.257,
+        "mae": 1.0013,
+        "r2": 0.7529,
+        "mape": 5.38,
+        "cv_r2_mean": 0.7665,
+        "cv_r2_std": 0.0165
+      }
+    }
+  }
+}
